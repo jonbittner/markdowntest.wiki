@@ -1,2 +1,5 @@
 Welcome to the markdowntest wiki!
-[ ] test list
+
+- [x] test list
+- [ ] another thing
+ - [ ] something else
